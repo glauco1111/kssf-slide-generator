@@ -1,0 +1,19 @@
+# Images (download separately — see prompt for URLs)
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# Generated output
+*.pptx
+*.pdf
+*_preview*.jpg
+slide*.jpg
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.txt
